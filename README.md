@@ -10,31 +10,30 @@ Facility Studio 5.7.3 是廠務工程初估、方案比較與設計需求整理�
 
 *實際執行的 5.7.3 v22 r3 macOS ARM64 候選包，繁中介面；原圖未裁切或改圖。已完成原生啟動及部分畫面檢視，仍為 **UNVALIDATED-COMPILE-ONLY**，不是全功能驗收或正式 FEED 核定。圖中自動配線選型已暫停。*
 
-[新版工作台及圖解導覽](docs/visual-tour.md#screenshots) · [成品身份、原圖 SHA256 與測試範圍](docs/images/README.md#v573-v22-r3)。此候選包尚未建立可核對的 Git commit 對應；圖片不代表本倉庫 main 即為 v22 來源；公開候選的下載與限制見下方。
+[新版工作台及圖解導覽](docs/visual-tour.md#screenshots) · [成品身份、原圖 SHA256 與測試範圍](docs/images/README.md#v573-v22-r3)。候選包與 Git commit 的對應仍待核實。
 
 ## 下載
 
-**目前可下載 Windows v22 portable EXE 與 Mac v22 r3 完整 ZIP。Mac 是未驗收候選，公開下載不代表正式驗收通過。** 正式驗收仍須以精確來源 commit、平台成品及 SHA256 對應的 CI／Release 證據為準；請勿將歷史版本的測試結果轉作本版證據。
+截至 2026-12-02，GitHub 將 **Windows x64 5.7.3 v22** 標為本倉庫的 Latest。
 
-| 5.7.3 交付目標 | 格式與使用方式 | 驗收狀態 |
+| 平台 | 版本與取得方式 | 已驗證範圍與待驗項目 |
 | --- | --- | --- |
-| [Windows x64（下載 v22 portable EXE）](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/Facility-Studio-5.7.3-v22-Windows-x64-Portable.exe)，Windows 10／11 為支援目標 | 單一 EXE，內含執行環境，下載後直接開啟 | 同一 EXE 已在 GitHub-hosted Windows Server 2022／2025 原生驗證；Windows 10／11 尚未實測，見[驗證範圍](#windows-v22-download-status) |
-| [macOS Apple Silicon ARM64（下載完整 ZIP）](https://github.com/azx4121/facility-studio/releases/download/facs-v22-r3-macos-arm64-unvalidated/FACS-v22-r3-UNVALIDATED-COMPILE-ONLY-macOS-arm64.zip) | v22 r3 單一完整 ZIP，內含 Facility Studio 5.7.3.app；完整解壓後開啟，不需拼檔 | **未驗收候選（UNVALIDATED-COMPILE-ONLY）**；完整原生 GUI、frozen 與工程驗收未完成；非 Universal／Intel／DMG |
-
-Mac ZIP：78,519,839 bytes；SHA256：`26dcbac483b5c039486af1d88b750ba7dda5f11dbb9965e88fabc08d0236643a`。[候選發布說明與限制](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-r3-macos-arm64-unvalidated)。請解壓至獨立位置，不覆蓋既有安裝或真實專案資料。
+| Windows x64 | [下載 5.7.3 v22 可攜 EXE](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/Facility-Studio-5.7.3-v22-Windows-x64-Portable.exe)。核對 SHA256 後直接開啟。 | 同一個 EXE 已在 Windows Server 2022 與 2025 通過測試。Windows 10／11 實機、高 DPI、完整 GUI 操作及安裝測試仍待驗。 |
+| macOS Apple Silicon | 5.7.3 v22 r3 是標示為 **UNVALIDATED-COMPILE-ONLY** 的 ARM64 預發行候選。見[候選版說明](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-r3-macos-arm64-unvalidated)。 | 已確認原生啟動與部分畫面。完整 GUI、封裝程式及工程驗收仍待完成。此版本僅提供 ARM64 架構。 |
+| 網頁版 | 本倉庫的 [Releases](https://github.com/azx4121/facility-studio/releases) 未列網頁版交付項目。 | 瀏覽器操作、專案讀回及報告匯出仍需對應版本的跨平台比對紀錄。 |
 
 <a id="windows-v22-download-status"></a>
-**Windows v22：已提供下載。** [發布說明與限制](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-windows-verified-42538089644-2) · [驗證紀錄](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/Windows_Verification.txt) · [SHA256SUMS](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/SHA256SUMS.txt)。EXE：102,853,589 bytes；SHA256：`7835d4b84cf99ea3e5e681b17eecc2bc8c2155a71463bda30a5e27c65351290b`。
+Windows EXE 為 102,853,589 bytes，SHA256 為 `7835d4b84cf99ea3e5e681b17eecc2bc8c2155a71463bda30a5e27c65351290b`。[雜湊清單](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/SHA256SUMS.txt) · [發布說明](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-windows-verified-42538089644-2) · [同一 EXE 的原生測試](https://github.com/azx4121/facility-studio/actions/runs/42538089644) · [驗證紀錄](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/Windows_Verification.txt)
 
-測試主機為 GitHub-hosted Windows Server 2022／2025，控制測試的 Python 已安裝；實際 EXE 啟動未使用外部 Python 程序，但這不是無 Python 主機測試。未涵蓋終端使用者 Windows 10／11、高 DPI、完整 GUI 操作或安裝測試；EXE 未簽章，可能出現安全提示。
+Windows 測試控制程式使用主機上的 Python，受測 EXE 則使用內建執行環境。EXE 未簽章，首次啟動可能出現安全提示。[安全提示說明](docs/signing.md)
 
-歷史公開測試版：[Windows win.10](https://github.com/azx4121/facility-studio/releases/tag/v5.6.0-win.10)／[macOS mac.8](https://github.com/azx4121/facility-studio/releases/tag/v5.6.0-mac.8)。舊版測試主機、DMG 與 Universal 支援不能轉作 5.7.3 證據。正式版名稱不表示已具備商用簽章或 Apple 公證，見[安全提示](docs/signing.md)。
+舊版使用者可查閱 5.6.0 的 [Windows win.10](https://github.com/azx4121/facility-studio/releases/tag/v5.6.0-win.10) 與 [macOS mac.8](https://github.com/azx4121/facility-studio/releases/tag/v5.6.0-mac.8) 預發行紀錄。各版的測試主機、架構與檔案雜湊請依該版紀錄核對。
 
 ## 依問題選入口
 
 | 需求 | 入口與範圍 |
 | --- | --- |
-| 電流、NFB、線徑候選與壓降初估 | [電力配線](docs/guides/electrical.md)，不含短路／保護協調 |
+| 電流初估與電力配線 | [電力配線](docs/guides/electrical.md)含歷史選型案例。Windows v22 限制載流量、線徑、NFB、壓降及保護接地線的自動選型。 |
 | 風管尺寸及路徑壓損 | [風管](docs/guides/duct.md)，需實際路徑及阻力 |
 | CDA、特氣與獨立 PV 真空 | [氣體與真空](docs/guides/gas-vacuum.md)，抽速必要條件不等於完整泵選型 |
 | 冷熱水、液體／純水管路、泵浦 | [水路](docs/guides/water.md)，核對物性、材料、相態與吸入條件 |

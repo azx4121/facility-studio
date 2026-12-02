@@ -10,30 +10,29 @@ Facility Studio 5.7.3 supports preliminary facility engineering calculations, op
 
 *Actual 5.7.3 v22 r3 macOS ARM64 candidate running natively, **English interface**, uncropped and unretouched. Native launch and selected screens have been checked; the package remains **UNVALIDATED-COMPILE-ONLY**, not fully accepted or FEED-certified. Long English sidebar labels are visibly clipped at this window size.*
 
-[Current workbench and visual tour](docs/visual-tour.en.md#screenshots) · [Artifact identity, original SHA256 and test scope](docs/images/README.md#v573-v22-r3). No verified Git commit mapping is available for this candidate. The images do not establish that repository main is the v22 build source; see the public candidate download and limits below.
+[Current workbench and visual tour](docs/visual-tour.en.md#screenshots) · [Artifact identity, original SHA256 and test scope](docs/images/README.md#v573-v22-r3). The Git source commit for this candidate remains unverified.
 
 <a id="installation-and-first-launch"></a>
 ## Download and run
 
-**The Windows v22 portable EXE and complete Mac v22 r3 ZIP are available below. The Mac download is an unvalidated candidate, not an accepted release.** Formal acceptance requires matching CI/Release evidence for the exact source commit, platform package and SHA256. Historical test results do not establish acceptance of this version.
+As of 2026-12-02, GitHub marks **Windows x64 5.7.3 v22** as the latest release in this repository.
 
-| 5.7.3 delivery target | Package and launch | Acceptance status |
+| Platform | Version and availability | Verification and remaining gaps |
 | --- | --- | --- |
-| [Windows x64 (download v22 portable EXE)](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/Facility-Studio-5.7.3-v22-Windows-x64-Portable.exe); Windows 10/11 support target | Single EXE with its runtime bundled; download and open directly | The same EXE passed native verification on GitHub-hosted Windows Server 2022/2025; end-user Windows 10/11 remains untested. See [verification scope](#windows-v22-download-status) |
-| [macOS Apple Silicon ARM64 (download complete ZIP)](https://github.com/azx4121/facility-studio/releases/download/facs-v22-r3-macos-arm64-unvalidated/FACS-v22-r3-UNVALIDATED-COMPILE-ONLY-macOS-arm64.zip) | One complete v22 r3 ZIP containing Facility Studio 5.7.3.app; extract fully before launch, with no parts to join | **Unvalidated candidate (UNVALIDATED-COMPILE-ONLY)**; full native GUI, frozen and engineering acceptance remain incomplete; no Universal, Intel or DMG claim |
-
-Mac ZIP: 78,519,839 bytes; SHA256: `26dcbac483b5c039486af1d88b750ba7dda5f11dbb9965e88fabc08d0236643a`. See [candidate release notes and limits](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-r3-macos-arm64-unvalidated). Extract to a separate location without replacing existing installations or real project data.
+| Windows x64 | [Download the 5.7.3 v22 portable EXE](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/Facility-Studio-5.7.3-v22-Windows-x64-Portable.exe). Verify its SHA256 and open it directly. | The same executable passed tests on Windows Server 2022 and 2025. Windows 10/11 devices, high DPI, full GUI interaction and installation remain untested. |
+| macOS on Apple Silicon | 5.7.3 v22 r3 is an ARM64 prerelease marked **UNVALIDATED-COMPILE-ONLY**. See the [candidate release notes](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-r3-macos-arm64-unvalidated). | Native launch and selected screens have been checked. Full GUI, packaged application and engineering acceptance remain open. This version targets ARM64 only. |
+| Web | The repository's [Releases](https://github.com/azx4121/facility-studio/releases) list no web deliverable. | Browser interaction, project round trips and report exports still need version-specific comparisons with desktop. |
 
 <a id="windows-v22-download-status"></a>
-**Windows v22: available for download.** [Release notes and limits](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-windows-verified-42538089644-2) · [Verification record](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/Windows_Verification.txt) · [SHA256SUMS](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/SHA256SUMS.txt). EXE: 102,853,589 bytes; SHA256: `7835d4b84cf99ea3e5e681b17eecc2bc8c2155a71463bda30a5e27c65351290b`.
+The Windows EXE is 102,853,589 bytes. Its SHA256 is `7835d4b84cf99ea3e5e681b17eecc2bc8c2155a71463bda30a5e27c65351290b`. [Checksums](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/SHA256SUMS.txt) · [Release notes](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-windows-verified-42538089644-2) · [Same-EXE native tests](https://github.com/azx4121/facility-studio/actions/runs/42538089644) · [Verification record](https://github.com/azx4121/facility-studio/releases/download/facs-v22-windows-verified-42538089644-2/Windows_Verification.txt)
 
-Testing used GitHub-hosted Windows Server 2022/2025 with Python installed for the test controllers. Actual EXE launches used no external Python process, but this is not a Python-free-host test. End-user Windows 10/11, high-DPI, full GUI interaction and installation testing are not covered. The EXE is not code-signed; security warnings may appear.
+The Windows test controllers used Python installed on the hosts. The tested EXE used its bundled runtime. The EXE is unsigned and may trigger a security prompt. [Security guidance](docs/signing.en.md)
 
-Historical prereleases: [Windows win.10](https://github.com/azx4121/facility-studio/releases/tag/v5.6.0-win.10) / [macOS mac.8](https://github.com/azx4121/facility-studio/releases/tag/v5.6.0-mac.8). Their tested hosts and Universal/DMG packages do not establish 5.7.3 acceptance. A formal version name does not establish trusted publisher signing or Apple notarization. See [security prompts](docs/signing.en.md).
+For the historical 5.6.0 prereleases, consult [Windows win.10](https://github.com/azx4121/facility-studio/releases/tag/v5.6.0-win.10) or [macOS mac.8](https://github.com/azx4121/facility-studio/releases/tag/v5.6.0-mac.8) for the hosts, architectures and file hashes covered by that version.
 
 ## Choose by task
 
-- [Electrical](docs/guides/electrical.en.md): current, breaker and conductor candidates; not short-circuit/protection coordination.
+- [Electrical estimates](docs/guides/electrical.en.md) include historical sizing examples. Windows v22 restricts automatic ampacity, conductor, breaker, voltage-drop and protective-earth selections.
 - [Ducts](docs/guides/duct.en.md): dimensions and route pressure loss using entered conditions.
 - [Gases and standalone PV vacuum](docs/guides/gas-vacuum.en.md): volume conversion, pipe sizing and pumping-speed necessary conditions, not complete pump selection.
 - [Water, liquid/pure-water piping and pumps](docs/guides/water.en.md): verify properties, materials, phase and suction conditions.

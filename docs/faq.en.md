@@ -11,10 +11,8 @@ Packaged builds include the runtime. Calculations, projects and bundled help wor
 <a id="compatibility"></a>
 ## Platforms and installation
 
-- Windows x64: Windows 10/11 are support targets; the final packages require Windows Server 2022/2025 acceptance. Windows ARM and 32-bit are not claimed tested.
-- Installer: select a new empty directory. It creates application/uninstall entries, must not overwrite an occupied directory, and uninstall should remove only manifest-listed installed files, preserving later user files.
-- Portable: extract the entire ZIP and run its EXE; do not copy the EXE alone. Portable does not imply that all data is beside the executable.
-- Mac: this delivery targets Apple Silicon ARM64 ZIP containing `Facility Studio 5.7.3.app`, not Universal, Intel or DMG. Final tested macOS hosts/minimum support must be stated in the [acceptance record](verification/5.7.3-release-acceptance.md) and Release; old macOS 11+/Intel claims do not transfer.
+- **Windows x64** 5.7.3 v22 ships as one portable EXE. Verify its hash and open it directly. User data defaults to the user's home directory. The test hosts ran Windows Server 2022 and 2025. End-user Windows 10/11 devices remain untested. [Download and verification record](../README.en.md#download-and-run)
+- **Mac on Apple Silicon** has an ARM64-only 5.7.3 v22 r3 candidate. See the [prerelease notes](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-r3-macos-arm64-unvalidated) for the scope of testing and outstanding checks.
 
 Enterprise policies and other physical systems need individual confirmation.
 

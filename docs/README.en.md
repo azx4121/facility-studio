@@ -6,7 +6,7 @@
 
 [Version changes and release contract](releases/v5.7.3.md) · [Formal acceptance evidence schema](verification/5.7.3-release-acceptance.md) · [Design review](guides/design-review.en.md) · [Capacity planning](guides/capacity.en.md)
 
-Windows x64 installer/portable and Mac ARM64 ZIP require final native acceptance before publication. Dated and win.10/mac.8 links below are historical evidence, not a 5.7.3 pass.
+Windows 5.7.3 v22 ships as one portable EXE. The Mac v22 r3 ARM64 prerelease is still awaiting full acceptance. See the [platform table](../README.en.md#download-and-run) for the download, checksum and verification scope. The win.10/mac.8 records below cover 5.6.0.
 
 [win.10 / mac.8 UI unification](2026-11-01-win10-mac8-ui-unification.md) · [win.9 / mac.7 acceptance record](2026-10-31-win9-mac7-acceptance.md) · [Windows win.8 工程修正與原生驗收 / Corrections and acceptance](2026-10-18-windows-report-audit.md) · [win.4／mac.6 整合歷史](2026-10-16-gemini-integration-review.md)
 
