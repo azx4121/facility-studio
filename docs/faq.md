@@ -11,10 +11,8 @@
 <a id="compatibility"></a>
 ## 支援哪些電腦？怎麼安裝？
 
-- Windows x64：Windows 10／11 為支援目標；正式包須在 Windows Server 2022／2025 重驗。結果見對應 commit 的 CI 與 Release 附件，不宣稱 Windows ARM 或 32 位元已驗。
-- Windows 安裝版：選新的空目錄，建立程式入口及卸載資訊。不可用它覆蓋已有資料的目錄。卸載按安裝清單處理，不應刪除使用者後建檔案。
-- Windows portable：完整解壓後執行內部 EXE，不能只複製 EXE。portable 不表示所有資料都保存在程式旁。
-- Mac：本版平台範圍只包含 Apple Silicon ARM64 ZIP，完整解壓後開啟 `Facility Studio 5.7.3.app`；不是 Universal、Intel 或 DMG。最終原生驗收、實測 macOS 與最低支援版本以[驗收頁](verification/5.7.3-release-acceptance.md)及最終 Release 為準，不沿用舊版 macOS 11+／Intel 宣稱。
+- **Windows x64** 公開版 5.7.3 v22 為單一可攜 EXE。核對雜湊後直接開啟，資料預設存於使用者目錄。已測主機為 Windows Server 2022／2025，Windows 10／11 實機仍待驗。[下載與驗證紀錄](../README.md#下載)
+- **Apple Silicon Mac** 的 5.7.3 v22 r3 僅提供 ARM64 候選。評估範圍及待完成項目見[預發行說明](https://github.com/azx4121/facility-studio/releases/tag/facs-v22-r3-macos-arm64-unvalidated)。
 
 企業政策及其他實機仍需個別確認。
 

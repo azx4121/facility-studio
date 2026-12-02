@@ -6,7 +6,7 @@
 
 [版本變更與發布契約](releases/v5.7.3.md) · [正式驗收證據格式](verification/5.7.3-release-acceptance.md) · [設計審查](guides/design-review.md) · [容量規劃](guides/capacity.md)
 
-Windows x64 installer／portable、Mac ARM64 ZIP 均須最終成品驗收後才公開。下方日期與 win.10／mac.8 等連結是歷史證據，不能轉用為本次通過聲明。
+Windows 5.7.3 v22 的公開成品為單一可攜 EXE。Mac v22 r3 ARM64 仍是未完成驗收的預發行候選。下載、雜湊與各平台驗收進度見[首頁平台表](../README.md#下載)。下方的 win.10／mac.8 屬於 5.6.0。
 
 [win.10／mac.8 畫面一致 / UI unification](2026-11-01-win10-mac8-ui-unification.md) · [win.9／mac.7 驗收紀錄 / Acceptance record](2026-10-31-win9-mac7-acceptance.md) · [Windows win.8 工程修正與原生驗收 / Corrections and acceptance](2026-10-18-windows-report-audit.md) · [win.4／mac.6 整合歷史](2026-10-16-gemini-integration-review.md)
 
